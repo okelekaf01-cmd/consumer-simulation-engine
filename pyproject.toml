@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "consumer-simulation-engine"
+version = "0.1.0"
+description = "Local research engine for synthetic consumer interviews"
+requires-python = ">=3.11"
+dependencies = ["pydantic>=2.7,<3", "httpx>=0.27,<1", "filelock>=3.13,<4"]
+
+[project.optional-dependencies]
+score = ["numpy>=1.26,<3", "onnxruntime>=1.17,<2", "tokenizers>=0.19,<1"]
+
+[project.scripts]
+consumer-sim = "consumer_sim.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["consumer_sim*"]

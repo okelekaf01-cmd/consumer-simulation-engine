@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "market": "United States",
+  "language": "English",
+  "scenario": "You are browsing items for your weekday lunches.",
+  "question": "How would you consider this item for your usual lunch routine? What matters most to you?",
+  "products": [
+    {
+      "id": "box-a",
+      "description": "A 0.9 L portable electric lunch box, USD 25. Requires a power outlet. Whether the liner is removable is unknown."
+    },
+    {
+      "id": "box-b",
+      "description": "A 0.9 L portable electric lunch box, USD 32. Requires a power outlet and has a removable washable liner."
+    }
+  ],
+  "population": {
+    "mode": "quota",
+    "size": 12,
+    "source": "Illustrative seller-defined lunch environments; proportions are assumptions.",
+    "segments": [
+      {
+        "id": "microwave",
+        "percent": 50,
+        "profiles": [
+          {
+            "work": "office",
+            "lunch": "shared microwave and socket; packs lunch four days a week"
+          },
+          {
+            "work": "student on campus",
+            "lunch": "shared microwave and socket; usually buys lunch"
+          }
+        ]
+      },
+      {
+        "id": "socket",
+        "percent": 25,
+        "profiles": [
+          {
+            "work": "rotating work sites",
+            "lunch": "socket available, no microwave; usually packs leftovers"
+          },
+          {
+            "work": "night shift",
+            "lunch": "socket available, no microwave; often eats cold food"
+          }
+        ]
+      },
+      {
+        "id": "no-power",
+        "percent": 25,
+        "profiles": [
+          {
+            "work": "delivery driver",
+            "lunch": "no accessible outlet or microwave during break"
+          },
+          {
+            "work": "outdoor work",
+            "lunch": "no accessible outlet or microwave; carries a thermos"
+          }
+        ]
+      }
+    ]
+  },
+  "arms": [
+    "persona"
+  ],
+  "draws": 2,
+  "execution": {
+    "provider": "mock",
+    "model": "fixture-en-v1",
+    "concurrency": 4,
+    "rpm": 120,
+    "tpm": 500000,
+    "timeout_seconds": 45,
+    "retries": 1,
+    "max_output_tokens": 128,
+    "temperature": 0.7,
+    "input_usd_per_million": 0,
+    "output_usd_per_million": 0,
+    "budget_usd": 0,
+    "rate_source": "Local mock. No charge."
+  }
+}

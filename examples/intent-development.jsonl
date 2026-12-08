@@ -1,0 +1,6 @@
+{"id":"clear-refusal","text":"I definitely would not buy this.","expected_mean_range":[1,2]}
+{"id":"clear-interest","text":"I definitely would buy this.","expected_mean_range":[4,5]}
+{"id":"negated-intent","text":"I thought I would buy it, but I have decided against buying it.","expected_mean_range":[1,2]}
+{"id":"conditional","text":"I would buy it if I had a socket, but at my current site I cannot use it.","expected_mean_range":[1,2]}
+{"id":"unknown","text":"I need more information before I can decide.","expected_mean_range":null}
+{"id":"ambivalent","text":"I am undecided about buying this.","expected_mean_range":[2,4]}
